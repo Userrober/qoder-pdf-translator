@@ -1,0 +1,38 @@
+# 密钥与本地配置（绝不提交）
+.env
+*.env
+!.env.example
+credential.json
+*.pem
+*.key
+
+# 翻译产物与中间文件
+*.pdf
+*.png
+*.jpg
+survey_trans/
+work/
+selfwork/
+out/
+output/
+translations.json
+units.json
+segments.json
+batch_*.json
+*.log
+
+# 第三方源码（作为依赖安装，不入库）
+BabelDOC/
+qoder-proxy-main/
+waygate-qoder-main/
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# 系统
+.DS_Store
